@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: pt.ul.fc.css.urbanwheels.BicycleControllerTest
+-------------------------------------------------------------------------------
+Tests run: 15, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 6.056 s - in pt.ul.fc.css.urbanwheels.BicycleControllerTest
